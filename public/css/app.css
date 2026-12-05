@@ -117,3 +117,72 @@ th, td {
 .inline-form {
     display: inline;
 }
+/* Login and Register Pages */
+
+.auth-page {
+    width: 100%;
+    max-width: 440px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.auth-page h2 {
+    text-align: center;
+    color: #1f2937;
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 26px;
+}
+
+.auth-page .form-group {
+    margin-bottom: 18px;
+}
+
+.auth-page label {
+    display: block;
+    margin-bottom: 7px;
+    color: #374151;
+    font-weight: bold;
+}
+
+.auth-page input {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.auth-page input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.auth-page .btn {
+    width: 100%;
+    padding: 11px;
+    margin-top: 5px;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.auth-page .auth-link {
+    text-align: center;
+    margin-top: 20px;
+    color: #555555;
+    font-size: 14px;
+}
+
+.auth-page .auth-link a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.auth-page .auth-link a:hover {
+    text-decoration: underline;
+}
